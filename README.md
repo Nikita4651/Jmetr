@@ -1,3 +1,15 @@
-![jmetr error.png](skrin/jmetr%20error.png)
-![jmetr(1).png](skrin/jmetr%281%29.png)
-![DB.png](skrin/DB.png)
+![v1(1).png](skrin/v1%281%29.png)
+
+![v1.png](skrin/v1.png)
+
+![v1(2).png](skrin/v1%282%29.png)
+
+![v2(1).png](skrin/v2%281%29.png)
+
+![v2(2).png](skrin/v2%282%29.png)
+
+![v2(3).png](skrin/v2%283%29.png)
+
+![v2.png](skrin/v2.png)
+
+![Jmetr URL.png](skrin/Jmetr%20URL.png)
